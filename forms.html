@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форми</title>
+</head>
+<body>
+    <form action="forms.js" method="get">
+        <div>
+            <label for="name">Ім'я</label><br />
+            <input type="text" name="name" id="name" placeholder="Введіть Ваше ім'я" required>
+        </div>
+        <div>
+            Більше подобаються<br />
+            <input type="radio" name="like" value="pancakes" id="likePancakes" required><label for="likePancakes">Млинці</label>
+            <input type="radio" name="like" value="waffles" id="likeWaffles" required><label for="likeWaffles">Вафлі</label>
+        </div>
+        <div>
+            <label for="science">Цікавлюсь</label><br />
+            <select name="science" id="science">
+                <option value="none">Не вказано</option>
+                <option value="natural">Природничими науками</option>
+                <option value="social">Суспільними науками</option>
+                <option value="exact">Точними науками</option>
+            </select>
+        </div>
+        <div>
+            <label for="agree">Згода на обробку персональних даних</label>
+            <input type="checkbox" name="agree" id="agree" value="1">
+        </div>
+        <div>
+            <button type="reset">Очистити форму</button>
+            <button type="submit">Відправити форму</button>
+        </div>
+    </form>
+    <script src="./forms.js"></script>
+</body>
+</html>
